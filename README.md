@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecation Notice**: This repository is deprecated and no longer maintained or supported by Looker/Google. It has been archived and made read-only. This functionality has been replaced by native [Conversational Analytics in Looker](https://docs.cloud.google.com/looker/docs/conversational-analytics-overview).
+
 # Looker Explore Assistant
 
 This is an extension or API plugin for Looker that integrates LLM's hosted on Vertex AI into a natural language experience powered by Looker's modeling layer.
